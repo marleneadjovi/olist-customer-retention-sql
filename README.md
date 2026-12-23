@@ -31,7 +31,7 @@ The raw data files are not included in this repository. Download them from Kaggl
 | `sql/05_monthly_active_customers.sql` | Counts active customers per month, with every month present (zero-filled calendar) and a 3-month rolling average. |
 | `sql/06_customers_by_state.sql` | Counts customers and repeat customers (2 orders or more) per state, for states with at least 500 customers, and ranks the states. |
 
-The SQL files are in the `sql/` folder. Run them in this order: 01 to 06.
+The SQL files are in the `sql/` folder; run them in this order: 01 to 06. The charts are in the `images/` folder.
 
 ## Method
 
@@ -47,6 +47,8 @@ The SQL files are in the `sql/` folder. Run them in this order: 01 to 06.
 ## Results
 
 ### 1. Cohort retention
+
+![Cohort retention heatmap](images/01_cohort_heatmap.png)
 
 Share of each cohort (in %) that bought again 1 to 6 months after the first purchase.
 Values are already percentages: **0.4 means 0.4%**, not 40%.
@@ -78,6 +80,8 @@ Check: the cohort sizes add up to **94,703**, the total number of customers. Eac
 
 ### 2. Monthly active customers
 
+![Monthly active customers](images/02_monthly_active_customers.png)
+
 Distinct customers with at least one order in the month, and the 3-month rolling average.
 
 | Month | Active customers | 3-month average |
@@ -106,6 +110,8 @@ Distinct customers with at least one order in the month, and the 3-month rolling
 Every month has orders, so no month is zero. Each month, **97% to 99.8%** of active customers are **new** customers (compare with the cohort sizes above).
 
 ### 3. Repeat customers by state
+
+![Repeat customers by state](images/03_repeat_customers_by_state.png)
 
 States with at least 500 customers. A repeat customer placed 2 orders or more.
 
