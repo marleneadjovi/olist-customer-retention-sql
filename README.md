@@ -48,7 +48,7 @@ The SQL files are in the `sql/` folder; run them in this order: 01 to 06. The ch
 
 ### 1. Cohort retention
 
-![Cohort retention heatmap](images/01_cohort_heatmap.png)
+![Cohort retention heatmap](images/01_cohort_heatmap.webp)
 
 Share of each cohort (in %) that bought again 1 to 6 months after the first purchase.
 Values are already percentages: **0.4 means 0.4%**, not 40%.
@@ -80,7 +80,7 @@ Check: the cohort sizes add up to **94,703**, the total number of customers. Eac
 
 ### 2. Monthly active customers
 
-![Monthly active customers](images/02_monthly_active_customers.png)
+![Monthly active customers](images/02_monthly_active_customers.webp)
 
 Distinct customers with at least one order in the month, and the 3-month rolling average.
 
@@ -111,7 +111,7 @@ Every month has orders, so no month is zero. Each month, **97% to 99.8%** of act
 
 ### 3. Repeat customers by state
 
-![Repeat customers by state](images/03_repeat_customers_by_state.png)
+![Repeat customers by state](images/03_repeat_customers_by_state.webp)
 
 States with at least 500 customers. A repeat customer placed 2 orders or more.
 
