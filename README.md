@@ -155,4 +155,4 @@ In the cohort table, the empty cells at the bottom right are expected: recent co
 
 ## Author
 
-**Marlène ADJOVI** · Data analyst, Cotonou, Benin
+**Marlène ADJOVI** · Cotonou, Benin
